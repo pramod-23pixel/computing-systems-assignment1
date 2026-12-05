@@ -1,0 +1,72 @@
+﻿Collected: 2026-12-04 17:45:36
+
+=== Operating system ===
+Caption        : Microsoft Windows 11 Home Single Language
+Version        : 10.0.26300
+BuildNumber    : 26300
+OSArchitecture : 64-bit
+DisplayVersion : 26H2
+
+=== Computer system ===
+Manufacturer          : Dell Inc.
+Model                 : Dell 14 Plus DB14250
+SystemType            : x64-based PC
+PCSystemType          : 2
+TotalPhysicalMemoryGB : 15.6
+Manufacturer : Dell Inc.
+Product      : 0GMRHK
+
+=== Processor ===
+Name                          : Intel(R) Core(TM) Ultra 5 226V
+Manufacturer                  : GenuineIntel
+NumberOfCores                 : 8
+NumberOfLogicalProcessors     : 8
+MaxClockSpeed                 : 2100
+L2CacheSize                   : 14336
+L3CacheSize                   : 8192
+Architecture                  : 9
+VirtualizationFirmwareEnabled : False
+
+=== Memory modules ===
+BankLabel CapacityGB Speed ConfiguredClockSpeed SMBIOSMemoryType FormFactor Manufacturer PartNumber
+--------- ---------- ----- -------------------- ---------------- ---------- ------------ ----------
+                   2  8533                 8533               35          0                        
+                   2  8533                 8533               35          0                        
+                   2  8533                 8533               35          0                        
+                   2  8533                 8533               35          0                        
+                   2  8533                 8533               35          0                        
+                   2  8533                 8533               35          0                        
+                   2  8533                 8533               35          0                        
+                   2  8533                 8533               35          0
+
+=== Physical disks ===
+FriendlyName      MediaType BusType SizeGB
+------------      --------- ------- ------
+2500 Micron 512GB SSD       NVMe     476.9
+
+=== Volumes ===
+DriveLetter FileSystemLabel FileSystem DriveType SizeGB FreeGB
+----------- --------------- ---------- --------- ------ ------
+          C OS              NTFS       Fixed      202.9   88.5
+          D F35             NTFS       Fixed        250   93.8
+
+=== Graphics ===
+Name                        : Intel(R) Arc(TM) 130V GPU (8GB)
+DriverVersion               : 32.0.101.8991
+CurrentHorizontalResolution : 2560
+CurrentVerticalResolution   : 1600
+CurrentRefreshRate          : 120
+
+=== Network adapters (no MAC/IP collected) ===
+Name                           InterfaceDescription                        Status       LinkSpeed MediaType    
+----                           --------------------                        ------       --------- ---------    
+Wi-Fi 5                        Intel(R) Wi-Fi 7 BE201 320MHz               Not Present  0 bps     Native 802.11
+Bluetooth Network Connection 2 Bluetooth Device (Personal Area Network) #2 Disconnected 3 Mbps    802.3        
+Wi-Fi 2                        Intel(R) Wi-Fi 7 BE201 320MHz               Not Present  0 bps     Native 802.11
+Wi-Fi                          Intel(R) Wi-Fi 7 BE201 320MHz               Up           400 Mbps  Native 802.11
+Tailscale                      Tailscale Tunnel                            Up           100 Gbps  IP
+
+=== Python ===
+Interpreter: C:\Users\user0\miniconda3\python.exe
+3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:12:50) [MSC v.1942 64 bit (AMD64)]
+Windows-11-10.0.26300-SP0

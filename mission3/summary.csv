@@ -1,0 +1,15 @@
+workload,mode,workers,median_s,min_s,max_s,speedup_vs_sequential
+cpu_bound,sequential,1,2.203,1.382,2.296,1.0
+cpu_bound,threads,2,1.181,1.106,2.27,1.87
+cpu_bound,threads,4,2.257,2.173,2.377,0.98
+cpu_bound,threads,8,2.187,2.112,2.23,1.01
+cpu_bound,processes,2,0.882,0.877,1.261,2.5
+cpu_bound,processes,4,0.667,0.617,0.719,3.3
+cpu_bound,processes,8,0.694,0.601,0.806,3.17
+io_bound,sequential,1,4.013,4.008,4.058,1.0
+io_bound,threads,2,2.01,2.008,2.01,2.0
+io_bound,threads,4,1.006,1.005,1.008,3.99
+io_bound,threads,8,0.509,0.508,0.51,7.89
+io_bound,processes,2,2.306,2.299,2.323,1.74
+io_bound,processes,4,1.33,1.314,1.345,3.02
+io_bound,processes,8,1.037,0.967,1.063,3.87

@@ -1,0 +1,72 @@
+--- power state --- 
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+
+BatteryStatus            : 1
+EstimatedChargeRemaining : 44
+
+
+
+
+
+Name              : Intel(R) Core(TM) Ultra 5 226V
+CurrentClockSpeed : 2100
+MaxClockSpeed     : 2100
+LoadPercentage    : 19
+
+
+
+--- interleaved run --- 
+  1 threads    n=4 wall=1.148s cpu(this process)=1.078s
+  2 threads    n=2 wall=1.769s cpu(this process)=1.594s
+  3 threads    n=4 wall=2.430s cpu(this process)=2.172s
+  4 sequential n=1 wall=2.612s cpu(this process)=2.094s
+  5 threads    n=2 wall=2.428s cpu(this process)=2.000s
+  6 sequential n=1 wall=2.182s cpu(this process)=1.969s
+  7 threads    n=4 wall=2.418s cpu(this process)=2.062s
+  8 processes  n=4 wall=0.809s cpu(this process)=0.016s
+  9 threads    n=2 wall=2.238s cpu(this process)=1.812s
+ 10 sequential n=1 wall=2.277s cpu(this process)=2.031s
+ 11 threads    n=4 wall=2.224s cpu(this process)=1.938s
+ 12 sequential n=1 wall=2.457s cpu(this process)=2.078s
+ 13 processes  n=4 wall=0.852s cpu(this process)=0.016s
+ 14 threads    n=4 wall=2.500s cpu(this process)=1.906s
+ 15 sequential n=1 wall=2.296s cpu(this process)=2.141s
+ 16 threads    n=4 wall=2.358s cpu(this process)=1.984s
+ 17 threads    n=4 wall=2.489s cpu(this process)=2.141s
+ 18 processes  n=4 wall=0.748s cpu(this process)=0.016s
+ 19 threads    n=2 wall=2.449s cpu(this process)=2.062s
+ 20 threads    n=4 wall=2.969s cpu(this process)=2.016s
+ 21 processes  n=4 wall=0.865s cpu(this process)=0.031s
+ 22 threads    n=4 wall=2.464s cpu(this process)=2.141s
+ 23 processes  n=4 wall=0.928s cpu(this process)=0.031s
+ 24 threads    n=4 wall=2.539s cpu(this process)=1.719s
+ 25 threads    n=2 wall=2.863s cpu(this process)=2.125s
+ 26 threads    n=2 wall=2.444s cpu(this process)=2.062s
+ 27 processes  n=4 wall=0.767s cpu(this process)=0.047s
+ 28 processes  n=4 wall=0.793s cpu(this process)=0.016s
+ 29 sequential n=1 wall=2.504s cpu(this process)=2.125s
+ 30 threads    n=2 wall=2.346s cpu(this process)=2.125s
+ 31 threads    n=2 wall=2.368s cpu(this process)=2.094s
+ 32 processes  n=4 wall=0.734s cpu(this process)=0.047s
+ 33 threads    n=2 wall=2.500s cpu(this process)=2.062s
+ 34 processes  n=4 wall=0.732s cpu(this process)=0.016s
+ 35 processes  n=4 wall=0.720s cpu(this process)=0.016s
+ 36 sequential n=1 wall=2.396s cpu(this process)=2.094s
+ 37 threads    n=4 wall=2.530s cpu(this process)=2.250s
+ 38 processes  n=4 wall=0.738s cpu(this process)=0.047s
+ 39 sequential n=1 wall=2.577s cpu(this process)=2.172s
+ 40 threads    n=4 wall=2.551s cpu(this process)=2.078s
+ 41 sequential n=1 wall=2.582s cpu(this process)=2.094s
+ 42 sequential n=1 wall=2.522s cpu(this process)=2.109s
+ 43 threads    n=2 wall=2.504s cpu(this process)=2.000s
+ 44 threads    n=2 wall=2.632s cpu(this process)=2.203s
+ 45 threads    n=2 wall=2.520s cpu(this process)=2.016s
+ 46 sequential n=1 wall=2.571s cpu(this process)=2.156s
+ 47 sequential n=1 wall=2.532s cpu(this process)=2.062s
+ 48 processes  n=4 wall=0.793s cpu(this process)=0.062s
+
+mode        workers  median_wall  min_wall  max_wall  median_cpu(this process)
+sequential        1       2.513     2.182     2.612         2.094
+threads           2       2.446     1.769     2.863         2.062
+threads           4       2.477     1.148     2.969         2.039
+processes         4       0.780     0.720     0.928         0.023

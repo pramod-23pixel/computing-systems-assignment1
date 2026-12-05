@@ -1,0 +1,88 @@
+Python 3.13.13 | Windows-11-10.0.26300-SP0 | logical CPUs = 8 | GIL enabled = True
+cpu_bound sequential workers=1 run=1 time=1.587s result=33860
+cpu_bound sequential workers=1 run=2 time=2.210s result=33860
+cpu_bound sequential workers=1 run=3 time=2.203s result=33860
+cpu_bound sequential workers=1 run=4 time=2.296s result=33860
+cpu_bound sequential workers=1 run=5 time=1.382s result=33860
+cpu_bound threads    workers=2 run=1 time=1.164s result=33860
+cpu_bound threads    workers=2 run=2 time=1.180s result=33860
+cpu_bound threads    workers=2 run=3 time=1.106s result=33860
+cpu_bound threads    workers=2 run=4 time=1.411s result=33860
+cpu_bound threads    workers=2 run=5 time=2.270s result=33860
+cpu_bound threads    workers=4 run=1 time=2.377s result=33860
+cpu_bound threads    workers=4 run=2 time=2.257s result=33860
+cpu_bound threads    workers=4 run=3 time=2.369s result=33860
+cpu_bound threads    workers=4 run=4 time=2.173s result=33860
+cpu_bound threads    workers=4 run=5 time=2.214s result=33860
+cpu_bound threads    workers=8 run=1 time=2.112s result=33860
+cpu_bound threads    workers=8 run=2 time=2.160s result=33860
+cpu_bound threads    workers=8 run=3 time=2.228s result=33860
+cpu_bound threads    workers=8 run=4 time=2.230s result=33860
+cpu_bound threads    workers=8 run=5 time=2.187s result=33860
+cpu_bound processes  workers=2 run=1 time=1.261s result=33860
+cpu_bound processes  workers=2 run=2 time=0.925s result=33860
+cpu_bound processes  workers=2 run=3 time=0.878s result=33860
+cpu_bound processes  workers=2 run=4 time=0.877s result=33860
+cpu_bound processes  workers=2 run=5 time=0.882s result=33860
+cpu_bound processes  workers=4 run=1 time=0.617s result=33860
+cpu_bound processes  workers=4 run=2 time=0.653s result=33860
+cpu_bound processes  workers=4 run=3 time=0.667s result=33860
+cpu_bound processes  workers=4 run=4 time=0.719s result=33860
+cpu_bound processes  workers=4 run=5 time=0.678s result=33860
+cpu_bound processes  workers=8 run=1 time=0.694s result=33860
+cpu_bound processes  workers=8 run=2 time=0.601s result=33860
+cpu_bound processes  workers=8 run=3 time=0.667s result=33860
+cpu_bound processes  workers=8 run=4 time=0.806s result=33860
+cpu_bound processes  workers=8 run=5 time=0.703s result=33860
+io_bound  sequential workers=1 run=1 time=4.013s result=16
+io_bound  sequential workers=1 run=2 time=4.013s result=16
+io_bound  sequential workers=1 run=3 time=4.058s result=16
+io_bound  sequential workers=1 run=4 time=4.009s result=16
+io_bound  sequential workers=1 run=5 time=4.008s result=16
+io_bound  threads    workers=2 run=1 time=2.010s result=16
+io_bound  threads    workers=2 run=2 time=2.008s result=16
+io_bound  threads    workers=2 run=3 time=2.010s result=16
+io_bound  threads    workers=2 run=4 time=2.010s result=16
+io_bound  threads    workers=2 run=5 time=2.008s result=16
+io_bound  threads    workers=4 run=1 time=1.005s result=16
+io_bound  threads    workers=4 run=2 time=1.006s result=16
+io_bound  threads    workers=4 run=3 time=1.005s result=16
+io_bound  threads    workers=4 run=4 time=1.008s result=16
+io_bound  threads    workers=4 run=5 time=1.007s result=16
+io_bound  threads    workers=8 run=1 time=0.508s result=16
+io_bound  threads    workers=8 run=2 time=0.509s result=16
+io_bound  threads    workers=8 run=3 time=0.509s result=16
+io_bound  threads    workers=8 run=4 time=0.508s result=16
+io_bound  threads    workers=8 run=5 time=0.510s result=16
+io_bound  processes  workers=2 run=1 time=2.323s result=16
+io_bound  processes  workers=2 run=2 time=2.302s result=16
+io_bound  processes  workers=2 run=3 time=2.299s result=16
+io_bound  processes  workers=2 run=4 time=2.311s result=16
+io_bound  processes  workers=2 run=5 time=2.306s result=16
+io_bound  processes  workers=4 run=1 time=1.345s result=16
+io_bound  processes  workers=4 run=2 time=1.330s result=16
+io_bound  processes  workers=4 run=3 time=1.322s result=16
+io_bound  processes  workers=4 run=4 time=1.314s result=16
+io_bound  processes  workers=4 run=5 time=1.341s result=16
+io_bound  processes  workers=8 run=1 time=1.037s result=16
+io_bound  processes  workers=8 run=2 time=0.967s result=16
+io_bound  processes  workers=8 run=3 time=0.987s result=16
+io_bound  processes  workers=8 run=4 time=1.064s result=16
+io_bound  processes  workers=8 run=5 time=1.037s result=16
+
+SUMMARY (median of 5 runs)
+workload  mode         workers  median s  speedup
+cpu_bound sequential         1     2.203      1.0
+cpu_bound threads            2     1.181     1.87
+cpu_bound threads            4     2.257     0.98
+cpu_bound threads            8     2.187     1.01
+cpu_bound processes          2     0.882      2.5
+cpu_bound processes          4     0.667      3.3
+cpu_bound processes          8     0.694     3.17
+io_bound  sequential         1     4.013      1.0
+io_bound  threads            2      2.01      2.0
+io_bound  threads            4     1.006     3.99
+io_bound  threads            8     0.509     7.89
+io_bound  processes          2     2.306     1.74
+io_bound  processes          4      1.33     3.02
+io_bound  processes          8     1.037     3.87
